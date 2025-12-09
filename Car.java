@@ -1,3 +1,4 @@
+// Car.java
 public class Car {
     private int id;
     private String brand;
@@ -5,20 +6,20 @@ public class Car {
     private int year;
     private String color;
     private double price;
-    private String regNumber;
+    private String registrationNumber;
 
     // Конструктор
-    public Car(int id, String brand, String model, int year, String color, double price, String regNumber) {
+    public Car(int id, String brand, String model, int year, String color, double price, String registrationNumber) {
         this.id = id;
         this.brand = brand;
         this.model = model;
         this.year = year;
         this.color = color;
         this.price = price;
-        this.regNumber = regNumber;
+        this.registrationNumber = registrationNumber;
     }
 
-    // Методы get и set
+    // Геттеры и сеттеры для всех полей
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
 
@@ -37,6 +38,6 @@ public class Car {
     public double getPrice() { return price; }
     public void setPrice(double price) { this.price = price; }
 
-    public String getRegNumber() { return regNumber; }
-    public void setRegNumber(String regNumber) { this.regNumber = regNumber; }
+    public String getRegistrationNumber() { return registrationNumber; }
+    public void setRegistrationNumber(String registrationNumber) { this.registrationNumber = registrationNumber; }
 }
